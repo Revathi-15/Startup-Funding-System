@@ -1,0 +1,13 @@
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+pandas
+numpy
+fastapi
+uvicorn
+streamlit
+requests
+beautifulsoup4
+ollama
